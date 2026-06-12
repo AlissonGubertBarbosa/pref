@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IluminaGov</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<body class="app-shell">
+
+<aside class="sidebar">
+  <div class="brand">
+    <div class="brand-mark">I</div>
+    <div class="brand-text">
+      <span>Plataforma</span>
+      <h2>IluminaGov</h2>
+    </div>
+  </div>
+
+  <nav class="sidebar-nav">
+    <a href="index.html">Dashboard</a>
+    <a href="solicitacao.html">Nova Solicitação</a>
+    <a href="status.html">Status</a>
+    <a href="solicitacoes.html">Solicitações</a>
+    <a href="relatorios.html">Relatórios</a>
+    <a href="empresa.html">Empresa</a>
+  </nav>
+
+  <div class="sidebar-foot">
+    Fluxo de atendimento com foco em velocidade, clareza e acompanhamento em tempo real.
+  </div>
+</aside>
+
+<main class="main">
+  <header class="page-header">
+    <div>
+      <p class="page-kicker">Dashboard operacional</p>
+      <h1>Controle de solicitações com foco em resposta rápida</h1>
+      <p>Visão geral das ocorrências, andamento dos atendimentos e performance da operação em um painel visual inspirado no Spotify.</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button" href="solicitacao.html">Nova solicitação</a>
+      <a class="button secondary" href="relatorios.html">Ver relatórios</a>
+    </div>
+  </header>
+
+  <section class="cards metric-grid" aria-label="Indicadores principais">
+    <article class="card">
+      <h3>Chamados abertos</h3>
+      <p>128</p>
+    </article>
+
+    <article class="card">
+      <h3>Em atendimento</h3>
+      <p>42</p>
+    </article>
+
+    <article class="card">
+      <h3>Concluídos</h3>
+      <p>890</p>
+    </article>
+
+    <article class="card">
+      <h3>Tempo médio</h3>
+      <p>1.8 dias</p>
+    </article>
+  </section>
+
+  <section class="table-section">
+    <div class="section-head">
+      <div>
+        <h2>Últimas solicitações</h2>
+        <p class="section-note">Principais registros recebidos nas últimas horas.</p>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Protocolo</th>
+          <th>Bairro</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>#2026</td>
+          <td>Centro</td>
+          <td>Em atendimento</td>
+        </tr>
+        <tr>
+          <td>#2027</td>
+          <td>Jardim América</td>
+          <td>Pendente</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

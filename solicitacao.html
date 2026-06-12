@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Solicitação</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="app-shell">
+
+<aside class="sidebar">
+  <div class="brand">
+    <div class="brand-mark">I</div>
+    <div class="brand-text">
+      <span>Plataforma</span>
+      <h2>IluminaGov</h2>
+    </div>
+  </div>
+
+  <nav class="sidebar-nav">
+    <a href="index.html">Dashboard</a>
+    <a href="solicitacao.html">Nova Solicitação</a>
+    <a href="status.html">Status</a>
+    <a href="solicitacoes.html">Solicitações</a>
+    <a href="relatorios.html">Relatórios</a>
+    <a href="empresa.html">Empresa</a>
+  </nav>
+
+  <div class="sidebar-foot">
+    Registre ocorrências com rapidez e mantenha o fluxo da operação sempre visível.
+  </div>
+</aside>
+
+<main class="main">
+  <header class="page-header">
+    <div>
+      <p class="page-kicker">Nova solicitação</p>
+      <h1>Abrir chamado em poucos passos</h1>
+      <p>Use esse formulário para registrar uma nova ocorrência com uma experiência mais limpa e objetiva.</p>
+    </div>
+  </header>
+
+  <section class="main-form section-card">
+    <form class="form-grid">
+      <input type="text" placeholder="Nome do solicitante">
+      <input type="text" placeholder="Endereço">
+      <input type="text" placeholder="Bairro">
+      <select>
+        <option>Lâmpada apagada</option>
+        <option>Pisca-pisca</option>
+        <option>Poste danificado</option>
+      </select>
+      <textarea placeholder="Descrição"></textarea>
+      <div class="form-actions">
+        <button type="submit">Enviar solicitação</button>
+        <a class="button secondary" href="index.html">Voltar ao painel</a>
+      </div>
+    </form>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
